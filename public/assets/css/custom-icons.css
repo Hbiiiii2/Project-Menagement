@@ -1,0 +1,74 @@
+/* Custom Icon Fixes */
+.fas, .far, .fab, .fa {
+  font-family: "Font Awesome 6 Free", "Font Awesome 6 Pro", "Font Awesome 6 Brands" !important;
+  font-weight: 900;
+}
+
+.far {
+  font-weight: 400;
+}
+
+.fab {
+  font-family: "Font Awesome 6 Brands" !important;
+  font-weight: 400;
+}
+
+/* Ensure icons are visible */
+.nav-link i {
+  display: inline-block !important;
+  width: 1em !important;
+  height: 1em !important;
+  line-height: 1 !important;
+}
+
+/* Icon container fixes */
+.icon-shape {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.icon-shape i {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Dashboard icon fixes */
+.fa-chart-pie:before {
+  content: "\f200" !important;
+}
+
+.fa-folder-open:before {
+  content: "\f07c" !important;
+}
+
+.fa-building:before {
+  content: "\f1ad" !important;
+}
+
+.fa-user:before {
+  content: "\f007" !important;
+}
+
+.fa-project-diagram:before {
+  content: "\f542" !important;
+}
+
+.fa-tasks:before {
+  content: "\f0ae" !important;
+}
+
+.fa-users:before {
+  content: "\f0c0" !important;
+}
+
+.fa-check-circle:before {
+  content: "\f058" !important;
+}
+
+/* Fallback for missing icons */
+.fa-lg {
+  font-size: 1.33333em !important;
+  line-height: 0.75em !important;
+  vertical-align: -0.125em !important;
+}
